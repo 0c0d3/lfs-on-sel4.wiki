@@ -2,9 +2,8 @@
 
 > Single-page project wiki (English).  
 > Project: **lfs-on-sel4** (0c0d3) — LFS-class Linux userspace on the seL4 microkernel (no Linux kernel, no Linux guest VM).  
-> Local workspace (source of this wiki): `/home/e/Documentos/Proyecto predeterminado/lfs-on-sel4`  
 > Repository: `https://github.com/0c0d3/lfs-on-sel4` (branch `master`)  
-> ISO (local): `/home/e/Documentos/Proyecto predeterminado/lfs-on-sel4/dist/lfs-on-sel4.iso` (30 MB)
+> ISO artifact: `dist/lfs-on-sel4.iso` (30 MB)
 
 ---
 
@@ -240,10 +239,9 @@ This project has explicit boundaries/validation in code/docs, but it is **not** 
 
 ---
 
-## 11. Quick Reference (Local)
+## 11. Quick Reference
 
-- Project dir: `/home/e/Documentos/Proyecto predeterminado/lfs-on-sel4`
-- ISO: `/home/e/Documentos/Proyecto predeterminado/lfs-on-sel4/dist/lfs-on-sel4.iso`
+- ISO: `dist/lfs-on-sel4.iso`
 - Build ISO: `scripts/make-sel4-usb-iso.sh`
 - Build rootfs: `./scripts/build-rootfs.sh --busybox /path/to/busybox --hello /path/to/hello`
 - Run VM: `scripts/run-lfs-vm.sh --kernel <kernel> --initrd <image> [--disk rootfs.ext2] [--graphic]`
